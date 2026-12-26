@@ -4,6 +4,26 @@ All notable releases, features, and fixes published for **Vortex CPM**.
 
 ---
 
+## v2.2.0 (2026-12-26)
+**Installer:** `VortexCPM_Setup_v2.2.0.exe` (`46.46 MB` / `48,713,958` bytes)  
+**SHA-256:** `3f6badcab8331770dc97e25d632135124323c8d87ed0f7eb3a4061978880ae4e`
+
+### Highlights
+- **BOQ Floor-Matrix (7+1 Tab) & 6-Level WBS Baseline Studio (`Create Baseline → Mode 2`):**
+  - Upload any bilingual Arabic/English or multi-building BOQ (`.xlsx`) with automatic building splitting (`Qty / N`), strict Rate/Amount filtering for **`فئة فقط` (`Rate Only`)** and **`محمل على البند` (`Included in Item`)** (zero false positives on Arabic specification text), and optional **Smart MEP Consolidation** with weighted-average LOA rates and exact **`0.00` BAC residual absorption**.
+  - Export a zero-error **7+1 Tab Excel Mapping Workbook** (`<Model>-BOQ Loading`, `<Model> Loading`, `WBS` 6-level `L0..L5`, `Cost Loading`, `BOQ-Activity Loading`, `Activity List`, `Master ID`, and automated `Reconciliation_Audit`) with live formulas (`SUM`, `SUMIFS`, `INDEX/MATCH`, `COUNTIF`, `IFERROR`) and logical UTF-8 Arabic.
+  - **Existing 7-Tab Repair Mode:** Import existing floor-matrix workbooks to automatically detect and repair duplicate `Item #` Cartesian join inflation, duplicate `Activity Name` `VLOOKUP` collisions, WBS typos, and flag scope-to-floor sanity anomalies before exporting a clean 8-tab `.xlsx` and fully linked `.XER`.
+  - **Complete 6-Level WBS (`L0..L5`) + 5 `L1` Phases + 2D Line-of-Balance Crew-Wave CPM `.XER`:** Replaces unlinked `5d` skeletons with productivity-sized durations, `Key Dates` / `Engineering` / `Procurement` / `Construction` / `T&C` phases, zero-dangle floor-by-floor trade logic, and 100% BAC `TASKRSRC` cost loading achieving **100.0% DCMA 14-Point compliance (`BaselinePass = True`)**.
+- **Weekly Site Photos (`.RAR` / `.ZIP` / `.7z`) & Company Logo Branding:**
+  - Upload weekly site photo archives (native `.rar`, `.zip`, `.7z`, or loose images) with EXIF auto-orientation, subfolder discipline tagging, Zip-Slip protection, and SQLite persistence.
+  - Upload a company logo and render both logo and weekly site photo galleries seamlessly across the native GPU Dashboard, offline base64 **HTML5 Dashboard**, **Executive `.PPTX` decks**, and **ReportLab `.PDF` reports** (with clean appendix page breaks).
+- **PowerPoint Presentation Engine Overhaul:**
+  - Upgraded custom sample theme/master cloning with crisp card grids, clean chart rendering, zero text overlap/clipping, dynamic per-project pagination, and 5-gate post-export verification.
+- **Quality & Verification Gate:**
+  - Passed full 8-layer audit (**`136/136` RPC endpoints, `100.00%`**), `15/15` Rust unit tests, `0` Clippy warnings (`-D warnings`), silent install test (`0` raw `.py` files), and verified end-to-end against real multi-building BOQ & 7-tab mapping workbooks.
+
+---
+
 ## v2.1.0 (2026-12-26)
 **Installer:** `VortexCPM_Setup_v2.1.0.exe` (`46.28 MB` / `48,531,904` bytes)  
 **SHA-256:** `f16e9ef9b2bd1c26ec24cf05605b595aed4b58239e6f98304892ebe45b82a23a`

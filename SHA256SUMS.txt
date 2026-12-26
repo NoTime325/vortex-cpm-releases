@@ -1,1 +1,1 @@
-f16e9ef9b2bd1c26ec24cf05605b595aed4b58239e6f98304892ebe45b82a23a  VortexCPM_Setup_v2.1.0.exe
+3f6badcab8331770dc97e25d632135124323c8d87ed0f7eb3a4061978880ae4e  VortexCPM_Setup_v2.2.0.exe
