@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tag": "v2.0.0",
+  "release_date": "2026-12-26",
+  "installer_name": "VortexCPM_Setup_v2.0.0.exe",
+  "download_url": "https://github.com/NoTime325/vortex-cpm-releases/releases/download/v2.0.0/VortexCPM_Setup_v2.0.0.exe",
+  "sha256": "c57e6bfb99c444af523135bd28b1fbe88f64a6a2ff25afd44afb4a86d162b22e",
+  "size_bytes": 48398637,
+  "changelog_url": "https://github.com/NoTime325/vortex-cpm-releases/blob/main/CHANGELOG.md"
+}
