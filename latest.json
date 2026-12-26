@@ -1,10 +1,11 @@
 {
-  "version": "2.0.0",
-  "tag": "v2.0.0",
+  "version": "2.1.0",
+  "tag": "v2.1.0",
   "release_date": "2026-12-26",
-  "installer_name": "VortexCPM_Setup_v2.0.0.exe",
-  "download_url": "https://github.com/NoTime325/vortex-cpm-releases/releases/download/v2.0.0/VortexCPM_Setup_v2.0.0.exe",
-  "sha256": "c57e6bfb99c444af523135bd28b1fbe88f64a6a2ff25afd44afb4a86d162b22e",
-  "size_bytes": 48398637,
-  "changelog_url": "https://github.com/NoTime325/vortex-cpm-releases/blob/main/CHANGELOG.md"
+  "installer_name": "VortexCPM_Setup_v2.1.0.exe",
+  "download_url": "https://github.com/NoTime325/vortex-cpm-releases/releases/download/v2.1.0/VortexCPM_Setup_v2.1.0.exe",
+  "sha256": "f16e9ef9b2bd1c26ec24cf05605b595aed4b58239e6f98304892ebe45b82a23a",
+  "size_bytes": 48531904,
+  "changelog_url": "https://github.com/NoTime325/vortex-cpm-releases/blob/main/CHANGELOG.md",
+  "notes": "Logical Milestone Progress Derivation (auto-100% Start/Commencement & linked Finish readiness %), Sample-Driven Custom .PPTX Presentation Engine, Multi-Project Schedule Update Hardening (LOE protection, AC preservation, lag calendars, 3-way deltas), WinUI 3 Mica UI, Animated Splash Screen & Auto-Updater."
 }
