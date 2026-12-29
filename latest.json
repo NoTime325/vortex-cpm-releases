@@ -1,11 +1,11 @@
 {
-  "version": "2.2.0",
-  "tag": "v2.2.0",
-  "release_date": "2026-12-26",
-  "installer_name": "VortexCPM_Setup_v2.2.0.exe",
-  "download_url": "https://github.com/NoTime325/vortex-cpm-releases/releases/download/v2.2.0/VortexCPM_Setup_v2.2.0.exe",
-  "sha256": "3f6badcab8331770dc97e25d632135124323c8d87ed0f7eb3a4061978880ae4e",
-  "size_bytes": 48713958,
+  "version": "2.2.1",
+  "tag": "v2.2.1",
+  "release_date": "2026-12-29",
+  "installer_name": "VortexCPM_Setup_v2.2.1.exe",
+  "download_url": "https://github.com/NoTime325/vortex-cpm-releases/releases/download/v2.2.1/VortexCPM_Setup_v2.2.1.exe",
+  "sha256": "bcb35496df02f2bab7e2f67f4b8c7d8d4e98851e322f4b345efb951b9efe1cf0",
+  "size_bytes": 48875441,
   "changelog_url": "https://github.com/NoTime325/vortex-cpm-releases/blob/main/CHANGELOG.md",
-  "notes": "BOQ Floor-Matrix (7+1 Tab) & 6-Level WBS Baseline Studio (bilingual/multi-building consolidation, 5-Trap Zero-Drift Audit, existing 7-tab repair importer, 100% DCMA Line-of-Balance CPM .XER), Weekly Site Photos (.RAR/.ZIP/.7z) & Company Logo branding across Dashboard/HTML/PPTX/PDF, PowerPoint Engine Overhaul, and 136/136 RPC 8-layer audit."
+  "notes": "XER Logic & ID Tools (auto-link missing relations on full .XER files + safe Activity ID renamer), BOQ-to-Schedule Cost Loader (.XER), direct BOQ total-cost reading as RT_Mat resources, Floor-Matrix sample parity, DCMA float tightening, crash & layout fixes, and 148/148 RPC 8-layer audit."
 }

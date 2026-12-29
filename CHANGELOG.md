@@ -4,6 +4,21 @@ All notable releases, features, and fixes published for **Vortex CPM**.
 
 ---
 
+## v2.2.1 (2026-12-29)
+**Installer:** `VortexCPM_Setup_v2.2.1.exe` (`46.61 MB` / `48,875,441` bytes)  
+**SHA-256:** `bcb35496df02f2bab7e2f67f4b8c7d8d4e98851e322f4b345efb951b9efe1cf0`
+
+### Highlights
+- **XER Logic & ID Tools (new `Baseline Studio` tab):** *Auto-Link Relations Only* completes or rebuilds `TASKPRED` on an existing full `.XER` while preserving every Activity ID, name, WBS, duration, actual and cost (`0.00` BAC drift, `0` dangles, DCMA float tightening); *Rename Activity IDs* safely renames `task_code` / Project ID on approved `.XER` files (Prefix+Renumber, Find & Replace, Prefix/Suffix, Mapping File, inline edits) with a duplicate / >40-char validation gate and live-formula `ID_Crosswalk_Log.xlsx`.
+- **BOQ-to-Schedule Cost Loader (.XER):** dynamic BOQ header detection, 3-tier matching (Exact / >=85% Fuzzy / Human Review), Many-to-1 & 1-to-Many splits, `Unmatched_Review.xlsx` round-trip, and a mandatory `±0.01` financial reconciliation gate.
+- **Correct BOQ Cost Reading:** the BOQ total amount column (e.g. `PDF Amount الإجمالي`) is now read directly (no `Qty × Rate` recomputation), subtotal rows are excluded to prevent double counting, and costs load as P6 Pro 23 compliant `RT_Mat` material resources.
+- **Floor-Matrix Mapping Sheet:** layout, codes, and styling now follow the provided sample workbook; Arabic MEP/ELV items no longer leak into Masonry.
+- **DCMA 14-Point Compliance:** automatic High Float tightening keeps generated baselines at Grade A; fixed a crash when opening *Affected Activities*.
+- **UI Polish:** Baseline Studio header no longer overlaps; XER tools use balanced, equal-size cards.
+- **Verified Quality Gate:** `148/148` RPC 8-layer audit PASS, `18/18` Rust tests, `0` Clippy warnings.
+
+---
+
 ## v2.2.0 (2026-12-26)
 **Installer:** `VortexCPM_Setup_v2.2.0.exe` (`46.46 MB` / `48,713,958` bytes)  
 **SHA-256:** `3f6badcab8331770dc97e25d632135124323c8d87ed0f7eb3a4061978880ae4e`
