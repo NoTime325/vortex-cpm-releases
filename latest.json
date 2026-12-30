@@ -1,11 +1,13 @@
 {
-  "version": "2.2.1",
-  "tag": "v2.2.1",
-  "release_date": "2026-12-29",
-  "installer_name": "VortexCPM_Setup_v2.2.1.exe",
-  "download_url": "https://github.com/NoTime325/vortex-cpm-releases/releases/download/v2.2.1/VortexCPM_Setup_v2.2.1.exe",
-  "sha256": "bcb35496df02f2bab7e2f67f4b8c7d8d4e98851e322f4b345efb951b9efe1cf0",
-  "size_bytes": 48875441,
+  "version": "2.3.0",
+  "tag": "v2.3.0",
+  "release_date": "2026-12-30",
+  "installer_name": "VortexCPM_Setup_v2.3.0.exe",
+  "download_url": "https://github.com/NoTime325/vortex-cpm-releases/releases/download/v2.3.0/VortexCPM_Setup_v2.3.0.exe",
+  "sha256": "f7e8796103eeb14d44cce005dc23564e2074d4318a5f3cee396b4ac057fae571",
+  "size_bytes": 48973953,
+  "remind_interval_minutes": 10,
+  "mandatory_reminder": true,
   "changelog_url": "https://github.com/NoTime325/vortex-cpm-releases/blob/main/CHANGELOG.md",
-  "notes": "XER Logic & ID Tools (auto-link missing relations on full .XER files + safe Activity ID renamer), BOQ-to-Schedule Cost Loader (.XER), direct BOQ total-cost reading as RT_Mat resources, Floor-Matrix sample parity, DCMA float tightening, crash & layout fixes, and 148/148 RPC 8-layer audit."
+  "notes": "Manpower & Equipment Resource Loading (302 Civil + MEP productivity norms, 12 labor trades, 9 equipment types, zero-BAC-drift Units-Only P6 RT_Labor/RT_Equip export, Dashboard Histogram & live-formula Excel report), BOQ reading restored to Qty×Rate≈Amount with optional mapper, Export Studio layout overhaul (equal-height cards & compact segmented toggle), driving_path_flag export persistence, Tender closing FF tie & Duration detection fixes, recurring 10-minute update reminders until downloaded, and 152/152 RPC 8-layer audit (22/22 suites, 21/21 Rust tests)."
 }

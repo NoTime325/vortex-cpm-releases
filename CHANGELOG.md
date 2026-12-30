@@ -4,6 +4,20 @@ All notable releases, features, and fixes published for **Vortex CPM**.
 
 ---
 
+## v2.3.0 (2026-12-30)
+**Installer:** `VortexCPM_Setup_v2.3.0.exe` (`46.71 MB` / `48,973,953` bytes)  
+**SHA-256:** `f7e8796103eeb14d44cce005dc23564e2074d4318a5f3cee396b4ac057fae571`
+
+### Highlights
+- **Manpower & Equipment Resource Loading (302 Civil + MEP Productivity Norms):** Embedded PyInstaller-safe catalog (`178` Civil across 15 sections + `124` MEP across 4 sections, `12` `RT_Labor` trades, `9` `RT_Equip` types) with bilingual EN/AR matching, `ton ↔ kg × 1000` conversion, zero-BAC-drift Units-Only P6 `.XER` export (`unit_id = ""`, per-row crew rates preserved), live-formula 4-sheet `Manpower_Loading_Report.xlsx`, **Load Manpower** toggles across Baseline Modes 0/1/2, new **Manpower & Crew Loader** tab in XER Tools, and **Dashboard Manpower Histogram & Trade Breakdown** card.
+- **Recurring Update Notifications Until Downloaded:** Automatic startup check + periodic 15-minute live poll + recurring **10-minute reminder toast** (`Reminder #N` badge) and persistent top-bar `Update v2.3.0` button until downloaded.
+- **BOQ Reading Restored (`Qty × Rate ≈ Amount`):** Restored exact algebraic verification/swap/fallback with optional `Map` sheet/column override panel.
+- **Export Studio Layout Overhaul:** Fixed vertical stretch bug on `segmented_group` inside top-down panels while preserving LTR order in RTL toolbars; equal-height twin PPTX wells and aligned PDF/Excel/HTML and XER/Markdown export rows.
+- **Core CPM & Baseline Fixes:** Persisted `driving_path_flag` and CPM `TASK` columns on `.XER` export; fixed `"ratio"` substring collision with `"Duration"` in Excel activity column inference; restored closing `:FF` tie on WBS `3.0 → 4.0` in Tender Master Plan.
+- **Verified Quality Gate:** **22/22** Python test suites PASS (`152/152` RPCs, L1–L8), **21/21** Rust tests PASS, `0` Clippy warnings, real `Basement_G8_BOQ.xlsx` Mode 2 + Manpower (`BAC = 103,524,141.74 EGP`, `DCMA = 100.0%`, `BAC drift = 0.00`).
+
+---
+
 ## v2.2.1 (2026-12-29)
 **Installer:** `VortexCPM_Setup_v2.2.1.exe` (`46.61 MB` / `48,875,441` bytes)  
 **SHA-256:** `bcb35496df02f2bab7e2f67f4b8c7d8d4e98851e322f4b345efb951b9efe1cf0`
